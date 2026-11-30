@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "fire_emblem_three_houses.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "the_sims_4.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

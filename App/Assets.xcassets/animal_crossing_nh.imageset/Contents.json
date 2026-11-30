@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "animal_crossing_new_horizons.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

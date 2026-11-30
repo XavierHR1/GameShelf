@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "mario_kart_8_deluxe.jpg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
